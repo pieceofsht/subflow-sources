@@ -1,0 +1,19 @@
+{
+  "id": "PIXIV",
+  "version": 1,
+  "label": "pixiv",
+  "mark": "p",
+  "category": "插画与小说",
+  "engine": "timeline_pixiv",
+  "home": "https://www.pixiv.net",
+  "hosts": [
+    "pixiv.net",
+    "www.pixiv.net"
+  ],
+  "ssoHosts": [
+    "accounts.pixiv.net"
+  ],
+  "notice": "登录后自动拉取关注作者的最新插画、漫画、动图与小说动态。",
+  "targets": [],
+  "checkIns": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "CIEN",
+  "version": 1,
+  "label": "Ci-en",
+  "mark": "C",
+  "category": "创作者赞助",
+  "engine": "timeline_cien",
+  "home": "https://ci-en.dlsite.com",
+  "hosts": [
+    "ci-en.dlsite.com",
+    "ci-en.net"
+  ],
+  "ssoHosts": [
+    "login.dlsite.com",
+    "ssl.dlsite.com"
+  ],
+  "notice": "兼容 ci-en.dlsite.com 与 ci-en.net 双域名登录态。",
+  "targets": [],
+  "checkIns": []
+}

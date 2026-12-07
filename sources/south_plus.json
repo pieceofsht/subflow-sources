@@ -1,0 +1,30 @@
+{
+  "id": "SOUTH_PLUS",
+  "version": 1,
+  "label": "南加",
+  "mark": "南",
+  "category": "同人社区论坛",
+  "engine": "phpwind",
+  "home": "https://south-plus.net",
+  "hosts": [
+    "south-plus.net",
+    "www.south-plus.net"
+  ],
+  "ssoHosts": [],
+  "notice": "登录后选择游戏、音声等板块，也可粘贴主题链接追踪更新；可选添加日常与周常自动任务脚本。",
+  "targets": [],
+  "checkIns": [
+    {
+      "id": "SOUTH_PLUS",
+      "label": "南加日常任务",
+      "rule": "每 18 小时一次：自动领取日常任务并在进行中的任务里完成",
+      "url": "https://raw.githubusercontent.com/pieceofsht/subflow-sources/main/checkins/south_plus_daily.json"
+    },
+    {
+      "id": "SOUTH_PLUS_WEEKLY",
+      "label": "南加周常任务",
+      "rule": "每周一次：自动领取周常任务并在进行中的任务里完成",
+      "url": "https://raw.githubusercontent.com/pieceofsht/subflow-sources/main/checkins/south_plus_weekly.json"
+    }
+  ]
+}

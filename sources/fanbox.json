@@ -1,0 +1,21 @@
+{
+  "id": "FANBOX",
+  "version": 1,
+  "label": "FANBOX",
+  "mark": "F",
+  "category": "创作者赞助",
+  "engine": "timeline_fanbox",
+  "home": "https://www.fanbox.cc",
+  "hosts": [
+    "fanbox.cc",
+    "www.fanbox.cc",
+    "api.fanbox.cc"
+  ],
+  "ssoHosts": [
+    "accounts.pixiv.net",
+    "www.pixiv.net"
+  ],
+  "notice": "登录后自动同步首页关注与支援创作者的最新投稿，支持静默会话续期。",
+  "targets": [],
+  "checkIns": []
+}

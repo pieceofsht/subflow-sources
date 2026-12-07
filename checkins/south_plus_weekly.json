@@ -1,0 +1,18 @@
+{
+  "id": "SOUTH_PLUS_WEEKLY",
+  "siteId": "SOUTH_PLUS",
+  "version": 1,
+  "label": "南加周常任务",
+  "rule": "每周一次：自动领取周常任务并在进行中的任务里完成",
+  "page": "https://south-plus.net/plugin.php?H_name-tasks.html",
+  "schedule": "cooldown_hours",
+  "cooldownHours": 168,
+  "driver": "phpwind_task",
+  "params": {
+    "taskId": "14",
+    "taskLabel": "周常",
+    "spacingMs": 1600,
+    "tasksUrl": "https://south-plus.net/plugin.php?H_name-tasks.html",
+    "verifyRegex": "var\\s+verifyhash\\s*=\\s*['\"]([0-9A-Za-z]+)['\"]"
+  }
+}

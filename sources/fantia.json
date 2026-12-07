@@ -1,0 +1,16 @@
+{
+  "id": "FANTIA",
+  "version": 1,
+  "label": "Fantia",
+  "mark": "Fa",
+  "category": "创作者赞助",
+  "engine": "timeline_fantia",
+  "home": "https://fantia.jp",
+  "hosts": [
+    "fantia.jp"
+  ],
+  "ssoHosts": [],
+  "notice": "登录后拉取参与中粉丝俱乐部的最新投稿。",
+  "targets": [],
+  "checkIns": []
+}

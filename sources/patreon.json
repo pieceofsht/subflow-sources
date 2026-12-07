@@ -1,0 +1,17 @@
+{
+  "id": "PATREON",
+  "version": 1,
+  "label": "Patreon",
+  "mark": "P",
+  "category": "创作者赞助",
+  "engine": "timeline_patreon",
+  "home": "https://www.patreon.com",
+  "hosts": [
+    "patreon.com",
+    "www.patreon.com"
+  ],
+  "ssoHosts": [],
+  "notice": "登录后拉取关注与赞助创作者的动态流。",
+  "targets": [],
+  "checkIns": []
+}

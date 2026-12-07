@@ -1,0 +1,27 @@
+{
+  "id": "MIRROR",
+  "version": 1,
+  "label": "M 系镜像",
+  "mark": "M",
+  "category": "同人社区论坛",
+  "engine": "html_forum",
+  "home": "https://mirror.chromaso.net",
+  "hosts": [
+    "mirror.chromaso.net"
+  ],
+  "ssoHosts": [],
+  "notice": "支持板块新帖订阅与作者追踪。",
+  "targets": [
+    {
+      "name": "小说文字区",
+      "url": "https://mirror.chromaso.net/forum/18",
+      "kind": "BOARD"
+    },
+    {
+      "name": "游戏与截图",
+      "url": "https://mirror.chromaso.net/forum/11",
+      "kind": "BOARD"
+    }
+  ],
+  "checkIns": []
+}

@@ -1,0 +1,33 @@
+{
+  "id": "GTS_WALTZ",
+  "version": 1,
+  "label": "巨娘华尔兹",
+  "mark": "GW",
+  "category": "同人社区论坛",
+  "engine": "discuz",
+  "home": "https://gtswaltz.org",
+  "hosts": [
+    "gtswaltz.org"
+  ],
+  "ssoHosts": [],
+  "threadRoot": "/",
+  "notice": "Discuz! 论坛板块与主题更新订阅。",
+  "targets": [
+    {
+      "name": "文章分享",
+      "url": "https://gtswaltz.org/forum.php?mod=forumdisplay&fid=122",
+      "kind": "BOARD"
+    },
+    {
+      "name": "电子游戏",
+      "url": "https://gtswaltz.org/forum.php?mod=forumdisplay&fid=43",
+      "kind": "BOARD"
+    },
+    {
+      "name": "文字游戏",
+      "url": "https://gtswaltz.org/forum.php?mod=forumdisplay&fid=45",
+      "kind": "BOARD"
+    }
+  ],
+  "checkIns": []
+}

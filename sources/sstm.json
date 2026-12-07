@@ -1,0 +1,49 @@
+{
+  "id": "SSTM",
+  "version": 1,
+  "label": "绅士同盟",
+  "mark": "SS",
+  "category": "同人社区论坛",
+  "engine": "invision",
+  "home": "https://sstm.moe",
+  "hosts": [
+    "sstm.moe"
+  ],
+  "ssoHosts": [],
+  "notice": "支持资源区分类订阅与主题追踪，可选添加零点自动签到脚本。",
+  "targets": [
+    {
+      "name": "同人资源区",
+      "url": "https://sstm.moe/files/category/2-",
+      "kind": "CATEGORY"
+    },
+    {
+      "name": "表 Galgame",
+      "url": "https://sstm.moe/files/category/5-",
+      "kind": "CATEGORY"
+    },
+    {
+      "name": "里 Galgame",
+      "url": "https://sstm.moe/files/category/3-",
+      "kind": "CATEGORY"
+    },
+    {
+      "name": "一般游戏",
+      "url": "https://sstm.moe/files/category/11-",
+      "kind": "CATEGORY"
+    },
+    {
+      "name": "汉化资源",
+      "url": "https://sstm.moe/files/category/4-",
+      "kind": "CATEGORY"
+    }
+  ],
+  "checkIns": [
+    {
+      "id": "SSTM",
+      "label": "绅士同盟零点签到",
+      "rule": "每天一次：在同盟签到区当天的签到帖回复当天日期；自动打卡在每天零点（北京时间）执行",
+      "url": "https://raw.githubusercontent.com/pieceofsht/subflow-sources/main/checkins/sstm_daily.json"
+    }
+  ]
+}

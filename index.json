@@ -1,0 +1,171 @@
+{
+  "repoVersion": 1,
+  "name": "SubFlow 订阅源与签到扩展仓库",
+  "description": "SubFlow (app.subflow) 解耦订阅源仓库，支持按需导入单个订阅源或批量导入，并可按订阅源自由选择安装绑定的自动签到脚本。",
+  "sources": [
+    {
+      "id": "PIXIV",
+      "version": 1,
+      "label": "pixiv",
+      "mark": "p",
+      "category": "插画与小说",
+      "engine": "timeline_pixiv",
+      "home": "https://www.pixiv.net",
+      "notice": "登录后自动拉取关注作者的最新插画、漫画、动图与小说动态。",
+      "url": "https://raw.githubusercontent.com/pieceofsht/subflow-sources/main/sources/pixiv.json",
+      "checkIns": []
+    },
+    {
+      "id": "FANBOX",
+      "version": 1,
+      "label": "FANBOX",
+      "mark": "F",
+      "category": "创作者赞助",
+      "engine": "timeline_fanbox",
+      "home": "https://www.fanbox.cc",
+      "notice": "登录后自动同步首页关注与支援创作者的最新投稿，支持静默会话续期。",
+      "url": "https://raw.githubusercontent.com/pieceofsht/subflow-sources/main/sources/fanbox.json",
+      "checkIns": []
+    },
+    {
+      "id": "CIEN",
+      "version": 1,
+      "label": "Ci-en",
+      "mark": "C",
+      "category": "创作者赞助",
+      "engine": "timeline_cien",
+      "home": "https://ci-en.dlsite.com",
+      "notice": "兼容 ci-en.dlsite.com 与 ci-en.net 双域名登录态。",
+      "url": "https://raw.githubusercontent.com/pieceofsht/subflow-sources/main/sources/cien.json",
+      "checkIns": []
+    },
+    {
+      "id": "PATREON",
+      "version": 1,
+      "label": "Patreon",
+      "mark": "P",
+      "category": "创作者赞助",
+      "engine": "timeline_patreon",
+      "home": "https://www.patreon.com",
+      "notice": "登录后拉取关注与赞助创作者的动态流。",
+      "url": "https://raw.githubusercontent.com/pieceofsht/subflow-sources/main/sources/patreon.json",
+      "checkIns": []
+    },
+    {
+      "id": "FANTIA",
+      "version": 1,
+      "label": "Fantia",
+      "mark": "Fa",
+      "category": "创作者赞助",
+      "engine": "timeline_fantia",
+      "home": "https://fantia.jp",
+      "notice": "登录后拉取参与中粉丝俱乐部的最新投稿。",
+      "url": "https://raw.githubusercontent.com/pieceofsht/subflow-sources/main/sources/fantia.json",
+      "checkIns": []
+    },
+    {
+      "id": "DLSITE",
+      "version": 1,
+      "label": "DLsite",
+      "mark": "D",
+      "category": "同人作品贩卖",
+      "engine": "dlsite",
+      "home": "https://www.dlsite.com",
+      "notice": "支持按关键词或类型标签追踪新作发售、作品预告与发售日程表。",
+      "url": "https://raw.githubusercontent.com/pieceofsht/subflow-sources/main/sources/dlsite.json",
+      "checkIns": []
+    },
+    {
+      "id": "PAWCHIVE",
+      "version": 1,
+      "label": "Pawchive",
+      "mark": "Pa",
+      "category": "画师归档",
+      "engine": "kemono",
+      "home": "https://pawchive.pw",
+      "notice": "支持追踪收藏夹作者更新与单作者主页动态。",
+      "url": "https://raw.githubusercontent.com/pieceofsht/subflow-sources/main/sources/pawchive.json",
+      "checkIns": []
+    },
+    {
+      "id": "SSTM",
+      "version": 1,
+      "label": "绅士同盟",
+      "mark": "SS",
+      "category": "同人社区论坛",
+      "engine": "invision",
+      "home": "https://sstm.moe",
+      "notice": "支持资源区分类订阅与主题追踪，可选添加零点自动签到脚本。",
+      "url": "https://raw.githubusercontent.com/pieceofsht/subflow-sources/main/sources/sstm.json",
+      "checkIns": [
+        {
+          "id": "SSTM",
+          "label": "绅士同盟零点签到",
+          "rule": "每天一次：在同盟签到区当天的签到帖回复当天日期；自动打卡在每天零点（北京时间）执行",
+          "url": "https://raw.githubusercontent.com/pieceofsht/subflow-sources/main/checkins/sstm_daily.json"
+        }
+      ]
+    },
+    {
+      "id": "SOUTH_PLUS",
+      "version": 1,
+      "label": "南加",
+      "mark": "南",
+      "category": "同人社区论坛",
+      "engine": "phpwind",
+      "home": "https://south-plus.net",
+      "notice": "登录后选择游戏、音声等板块，也可粘贴主题链接追踪更新；可选添加日常与周常自动任务脚本。",
+      "url": "https://raw.githubusercontent.com/pieceofsht/subflow-sources/main/sources/south_plus.json",
+      "checkIns": [
+        {
+          "id": "SOUTH_PLUS",
+          "label": "南加日常任务",
+          "rule": "每 18 小时一次：自动领取日常任务并在进行中的任务里完成",
+          "url": "https://raw.githubusercontent.com/pieceofsht/subflow-sources/main/checkins/south_plus_daily.json"
+        },
+        {
+          "id": "SOUTH_PLUS_WEEKLY",
+          "label": "南加周常任务",
+          "rule": "每周一次：自动领取周常任务并在进行中的任务里完成",
+          "url": "https://raw.githubusercontent.com/pieceofsht/subflow-sources/main/checkins/south_plus_weekly.json"
+        }
+      ]
+    },
+    {
+      "id": "MIRROR",
+      "version": 1,
+      "label": "M 系镜像",
+      "mark": "M",
+      "category": "同人社区论坛",
+      "engine": "html_forum",
+      "home": "https://mirror.chromaso.net",
+      "notice": "支持板块新帖订阅与作者追踪。",
+      "url": "https://raw.githubusercontent.com/pieceofsht/subflow-sources/main/sources/mirror.json",
+      "checkIns": []
+    },
+    {
+      "id": "GIANTESS_NIGHT",
+      "version": 1,
+      "label": "巨娘之夜",
+      "mark": "GN",
+      "category": "同人社区论坛",
+      "engine": "discuz",
+      "home": "https://giantessnight.com",
+      "notice": "Discuz! 论坛板块与主题更新订阅。",
+      "url": "https://raw.githubusercontent.com/pieceofsht/subflow-sources/main/sources/giantess_night.json",
+      "checkIns": []
+    },
+    {
+      "id": "GTS_WALTZ",
+      "version": 1,
+      "label": "巨娘华尔兹",
+      "mark": "GW",
+      "category": "同人社区论坛",
+      "engine": "discuz",
+      "home": "https://gtswaltz.org",
+      "notice": "Discuz! 论坛板块与主题更新订阅。",
+      "url": "https://raw.githubusercontent.com/pieceofsht/subflow-sources/main/sources/gts_waltz.json",
+      "checkIns": []
+    }
+  ]
+}

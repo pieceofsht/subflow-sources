@@ -1,0 +1,33 @@
+{
+  "id": "GIANTESS_NIGHT",
+  "version": 1,
+  "label": "巨娘之夜",
+  "mark": "GN",
+  "category": "同人社区论坛",
+  "engine": "discuz",
+  "home": "https://giantessnight.com",
+  "hosts": [
+    "giantessnight.com"
+  ],
+  "ssoHosts": [],
+  "threadRoot": "/gnforum2012/",
+  "notice": "Discuz! 论坛板块与主题更新订阅。",
+  "targets": [
+    {
+      "name": "原创文章",
+      "url": "https://giantessnight.com/gnforum2012/forum.php?mod=forumdisplay&fid=7",
+      "kind": "BOARD"
+    },
+    {
+      "name": "文章分享",
+      "url": "https://giantessnight.com/gnforum2012/forum.php?mod=forumdisplay&fid=8",
+      "kind": "BOARD"
+    },
+    {
+      "name": "电玩游戏",
+      "url": "https://giantessnight.com/gnforum2012/forum.php?mod=forumdisplay&fid=19",
+      "kind": "BOARD"
+    }
+  ],
+  "checkIns": []
+}

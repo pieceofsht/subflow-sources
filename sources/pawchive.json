@@ -1,0 +1,22 @@
+{
+  "id": "PAWCHIVE",
+  "version": 1,
+  "label": "Pawchive",
+  "mark": "Pa",
+  "category": "画师归档",
+  "engine": "kemono",
+  "home": "https://pawchive.pw",
+  "hosts": [
+    "pawchive.pw"
+  ],
+  "ssoHosts": [],
+  "notice": "支持追踪收藏夹作者更新与单作者主页动态。",
+  "targets": [
+    {
+      "name": "Favorites 收藏作者",
+      "url": "https://pawchive.pw/favorites?type=artist&sort=updated&order=desc",
+      "kind": "FAVORITES"
+    }
+  ],
+  "checkIns": []
+}

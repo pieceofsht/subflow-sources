@@ -1,0 +1,20 @@
+{
+  "id": "DLSITE",
+  "version": 1,
+  "label": "DLsite",
+  "mark": "D",
+  "category": "同人作品贩卖",
+  "engine": "dlsite",
+  "home": "https://www.dlsite.com",
+  "hosts": [
+    "dlsite.com",
+    "www.dlsite.com"
+  ],
+  "ssoHosts": [
+    "login.dlsite.com",
+    "ssl.dlsite.com"
+  ],
+  "notice": "支持按关键词或类型标签追踪新作发售、作品预告与发售日程表。",
+  "targets": [],
+  "checkIns": []
+}
